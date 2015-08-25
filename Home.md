@@ -26,9 +26,14 @@ Syncing Client Orders
 | vendor_id | internal id of vendor |
 
 To find the vendor id, click the link for 'vendor' on the client page in NS. The id will be in the url of the vendor. 
-4. In terminal, run `heroku run ./manage.py shell -r production`
+* In terminal, run 
+`heroku run ./manage.py shell -r production`
+
 `from items_sync.tasks import refresh_client_items`
+
 Their floship_client_id is found in the url when you click on the company in Clients on the backend. 
+
 `refresh_client_items(#floship_client_id)`
+
 Watch the terminal to verify that the items from that client have synced properly
 Exit terminal
