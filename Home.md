@@ -16,8 +16,8 @@ Creating the Client and User
 * After they are created as a client, navigate to Users in the Floship admin backend. 
 * Create a new User connected to the client, setting their email as the email address found in NS. 
 Syncing Client Orders
-1. After you've created the new client and user, create a new ClientSync_mapper on the backend
-2. The three ids needed coincide to these three ids in NS
+* After you've created the new client and user, create a new ClientSync_mapper on the backend
+* The three ids needed coincide to these three ids in NS
 
 | Floship Backend | NetSuite |
 |-----------------|----------|
@@ -28,12 +28,8 @@ Syncing Client Orders
 To find the vendor id, click the link for 'vendor' on the client page in NS. The id will be in the url of the vendor. 
 * In terminal, run 
 `heroku run ./manage.py shell -r production`
-
 `from items_sync.tasks import refresh_client_items`
-
 Their floship_client_id is found in the url when you click on the company in Clients on the backend. 
-
 `refresh_client_items(#floship_client_id)`
-
 Watch the terminal to verify that the items from that client have synced properly
 Exit terminal
