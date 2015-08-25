@@ -18,11 +18,13 @@ Creating the Client and User
 Syncing Client Orders
 1. After you've created the new client and user, create a new ClientSync_mapper on the backend
 2. The three ids needed coincide to these three ids in NS
+
 | Floship Backend | NetSuite |
 |-----------------|----------|
 | Items_sync id | client id (from the original list https://system.netsuite.com/app/common/custom/custlist.nl?id=47 ) |
 | orders_id | internal id |
 | vendor_id | internal id of vendor |
+
 To find the vendor id, click the link for 'vendor' on the client page in NS. The id will be in the url of the vendor. 
 4. In terminal, run `heroku run ./manage.py shell -r production`
 `from items_sync.tasks import refresh_client_items`
